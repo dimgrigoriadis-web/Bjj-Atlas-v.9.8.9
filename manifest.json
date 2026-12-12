@@ -1,0 +1,1 @@
+{"name": "BJJ Atlas", "short_name": "BJJ Atlas", "start_url": "./index.html", "display": "standalone", "background_color": "#0f1218", "theme_color": "#0f1218", "lang": "el", "icons": [{"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
